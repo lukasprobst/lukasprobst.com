@@ -1,16 +1,21 @@
 ---
 layout: page
 title: Explainable AI for Robot Action Predictions
-description: Research practical on graph-based explanations for imitation learning in robotics
+description: Research project on graph-based explanations for imitation learning in robotics
 img: assets/img/projects/irl_research_project/GNNExplainer_no_node_mask.jpg
 importance: 1
 category: academic
+featured: true
+year: 2025
+kind: Research project · KIT
+tags: [Explainable AI, Graph neural networks, Robotics]
+image_alt: Graph explanation visualization for a robotic drawer-closing task
 related_publications: false
 ---
 
 ## Overview
 
-As part of a research practical at KIT’s [Intuitive Robots Lab (IRL)](https://www.irl.iar.kit.edu/), I worked on explaining robot action predictions in imitation learning using graph-based methods. The project focused on making graph neural network predictions more transparent in robotic manipulation settings by analyzing which parts of the graph structure were most influential for the model’s decisions.
+As part of a research project at KIT’s [Intuitive Robots Lab (IRL)](https://www.irl.iar.kit.edu/), I worked on explaining robot action predictions in imitation learning using graph-based methods. The project focused on making graph neural network predictions more transparent in robotic manipulation settings by analyzing which parts of the graph structure were most influential for the model’s decisions.
 
 We evaluated several graph explainability methods (GNNExplainer, PGExplainer, and AttentionExplainer) in the context of robotic imitation learning. The experiments were conducted in the [RoboCasa simulation framework](https://www.irl.iar.kit.edu/) on a drawer-closing task, combining both quantitative evaluation and qualitative embedding analysis.
 
@@ -53,4 +58,4 @@ You can read the full project report here:
 
 ## Project context
 
-This project was completed at Karlsruhe Institute of Technology (KIT) as part of the Research Practical Course: Explainable Artificial Intelligence module.
+This project was completed at KIT’s [Intuitive Robots Lab (IRL)](https://www.irl.iar.kit.edu/) as part of the Research Practical Course: Explainable Artificial Intelligence module.
