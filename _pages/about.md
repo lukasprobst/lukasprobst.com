@@ -3,6 +3,8 @@ layout: default
 title: home
 permalink: /
 description: MSc Computer Science student working on language models, machine learning, and intelligent systems.
+og_title: "Lukas Probst | I work in machine learning research and engineering."
+og_image_alt: "Lukas Probst. I work in machine learning research and engineering."
 ---
 
 <div class="home">
