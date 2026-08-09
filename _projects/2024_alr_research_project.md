@@ -5,12 +5,17 @@ description: Imitation learning with teleoperation, simulation, and Movement Pri
 img: assets/img/projects/alr_research_project/colliders_drawer_knob_view.png
 importance: 2
 category: academic
+featured: true
+year: 2024
+kind: Research project · KIT
+tags: [Imitation learning, ALOHA, NVIDIA Isaac Lab]
+image_alt: Simulated ALOHA robot arms interacting with a drawer
 related_publications: false
 ---
 
 ## Overview
 
-As part of the Research Project Autonomous Learning Robots at KIT, I worked on integrating real and simulated ALOHA robots for imitation learning. The goal was to create a workflow in which human demonstrations could be performed through the [ALOHA](https://github.com/tonyzhaozh/aloha) teleoperation interface inside [NVIDIA Isaac Lab](https://github.com/isaac-sim/IsaacLab), recorded efficiently, and then used to train robot policies for manipulation tasks.
+As part of a research project with KIT’s [Autonomous Learning Robots (ALR) Lab](https://alr-kit.de), I worked on integrating real and simulated ALOHA robots for imitation learning. The goal was to create a workflow in which human demonstrations could be performed through the [ALOHA](https://github.com/tonyzhaozh/aloha) teleoperation interface inside [NVIDIA Isaac Lab](https://github.com/isaac-sim/IsaacLab), recorded efficiently, and then used to train robot policies for manipulation tasks.
 
 The project focused on connecting teleoperation, simulation, dataset recording, and policy execution into one coherent pipeline. We explored tasks such as table sweeping, block picking, and block transfer, and used Movement Primitive Diffusion (MPD) to learn fine-grained robot behavior from demonstrations.
 
@@ -53,4 +58,4 @@ You can read the full project report here:
 
 ## Project context
 
-This project was completed at Karlsruhe Institute of Technology (KIT) as part of the Research Project Autonomous Learning Robots module.
+This project was completed with KIT’s [Autonomous Learning Robots (ALR) Lab](https://alr-kit.de) as part of the Research Project Autonomous Learning Robots module.
