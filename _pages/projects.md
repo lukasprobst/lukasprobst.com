@@ -14,7 +14,6 @@ display_categories: [academic, personal]
     {% assign sorted_projects = categorized_projects | sort: 'importance' %}
     <section class="project-group" id="{{ category }}" aria-labelledby="{{ category }}-title">
       <div class="project-group-heading">
-        <p class="eyebrow">{{ category }}</p>
         <h2 id="{{ category }}-title">
           {% if category == 'academic' %}Research & coursework{% else %}Experiments & hackathons{% endif %}
         </h2>

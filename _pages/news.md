@@ -1,6 +1,6 @@
 ---
 layout: page
-title: false
+title: News
 permalink: /news/
 ---
 

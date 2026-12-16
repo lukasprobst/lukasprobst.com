@@ -36,6 +36,27 @@
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
           {% endfor %}
 
+          <!-- About -->
+          <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
+            <a class="nav-link" href="{{ '/' | relative_url }}">
+              {{- about_title }}
+              {% if page.permalink == '/' %}
+                <span class="sr-only">(current)</span>
+              {% endif %}
+            </a>
+          </li>
+          {% if site.posts.size > 0 %}
+            <!-- Blog (appears once there is at least one post) -->
+            <li class="nav-item {% if page.url contains '/blog/' %}active{% endif %}">
+              <a class="nav-link" href="{{ '/blog/' | relative_url }}">
+                Blog
+                {% if page.url contains '/blog/' %}
+                  <span class="sr-only">(current)</span>
+                {% endif %}
+              </a>
+            </li>
+          {% endif %}
+
           <!-- Other pages -->
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
@@ -97,9 +118,12 @@
               {% endif %}
             {% endif %}
           {% endfor %}
-          <li class="nav-item nav-email">
-            <a class="nav-link" href="mailto:info@lukasprobst.com">Email</a>
-          </li>
+          {% if site.data.socials.cv_pdf %}
+            <!-- CV (appears once cv_pdf is set in _data/socials.yml) -->
+            <li class="nav-item">
+              <a class="nav-link" href="{{ site.data.socials.cv_pdf | relative_url }}">CV</a>
+            </li>
+          {% endif %}
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
