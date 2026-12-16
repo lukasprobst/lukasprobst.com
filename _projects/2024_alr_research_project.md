@@ -52,8 +52,8 @@ You can read the full project report here:
 
 ## Links
 
-- [Teleoperation interface with simulation connection](https://github.com/probstlukas/aloha-group4)
-- [Extended Movement Primitive Diffusion repository](https://github.com/probstlukas/movement-primitive-diffusion)
+- [Teleoperation interface with simulation connection](https://github.com/lukasprobst/aloha-group4)
+- [Extended Movement Primitive Diffusion repository](https://github.com/lukasprobst/movement-primitive-diffusion)
 - ALOHA simulation repository (currently private, part of ALRhub intellectual property)
 
 ## Project context

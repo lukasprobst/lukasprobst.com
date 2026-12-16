@@ -4,13 +4,10 @@
       &copy; {{ site.time | date: '%Y' }} Lukas Probst.
       {% if site.last_updated %}Last updated: {{ 'now' | date: '%B %-d, %Y' }}.{% endif %}
     </p>
-    <nav aria-label="Footer">
-      <a href="mailto:info@lukasprobst.com">Email</a>
-      <a href="https://github.com/probstlukas">GitHub</a>
-      <a href="https://www.linkedin.com/in/lukas-probst">LinkedIn</a>
-      {% if site.impressum_path %}
+    {% if site.impressum_path %}
+      <nav aria-label="Footer">
         <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>
-      {% endif %}
-    </nav>
+      </nav>
+    {% endif %}
   </div>
 </footer>

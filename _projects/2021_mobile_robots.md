@@ -3,7 +3,7 @@ layout: page
 title: Autonomous Mobile Robot
 description: Built and programmed a microcontroller-based robot to autonomously navigate an obstacle course
 img: assets/img/projects/mobile_robots/parkour.jpg
-redirect: https://github.com/probstlukas/kit-mobile-robots
+redirect: https://github.com/lukasprobst/kit-mobile-robots
 importance: 6
 category: academic
 year: 2021
